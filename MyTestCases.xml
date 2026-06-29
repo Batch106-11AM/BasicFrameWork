@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+
+      <class name="MyRequired.AnimalsClass1">
+		<methods>
+			<include name="ct"></include>
+			<include name="mnk"></include>
+			<include name="at"></include>
+		</methods>
+	  </class>
+
+
+      <class name="MyRequired.AnimalsClass2">
+		<methods>
+			<include name="crc"></include>
+			<include name="grf"></include>
+			<include name="dg"></include>
+			<include name="hn"></include>
+		</methods>
+	  </class>
+
+
+      <class name="MyRequired.AnimalsClass3">
+		<methods>
+			<include name="pgn"></include>
+			<include name="ol"></include>
+			<include name="slth"></include>
+		</methods>
+	  </class>
+
+
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

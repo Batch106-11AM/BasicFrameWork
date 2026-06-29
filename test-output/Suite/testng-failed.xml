@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="AnimalsFailedPack.AnimalsClass1">
+        <methods>
+          <include name="shp"/>
+          <include name="mnk"/>
+          <include name="rt"/>
+        </methods>
+      </class> <!-- AnimalsFailedPack.AnimalsClass1 -->
+      <class name="AnimalsFailedPack.AnimalsClass3">
+        <methods>
+          <include name="kingfhr"/>
+          <include name="prt"/>
+        </methods>
+      </class> <!-- AnimalsFailedPack.AnimalsClass3 -->
+      <class name="AnimalsFailedPack.AnimalsClass2">
+        <methods>
+          <include name="fx"/>
+          <include name="kgr"/>
+        </methods>
+      </class> <!-- AnimalsFailedPack.AnimalsClass2 -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
